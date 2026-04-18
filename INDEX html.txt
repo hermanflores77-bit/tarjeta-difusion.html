@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuentas Claras</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#e8f4fb;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:#fff;border-radius:16px;border:1px solid #b8d9ee;max-width:420px;width:100%;overflow:hidden}
+.hdr{background:#0c4a6e;padding:20px 22px}
+.hdr h1{color:#fff;font-size:22px;font-weight:700;margin:0 0 4px}
+.hdr p{color:#cde8f7;font-size:14px;margin:0}
+.body{padding:20px 22px;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.qr-wrap{background:#fff;border:1px solid #b8d9ee;border-radius:10px;padding:8px;flex-shrink:0}
+.qr-wrap svg{display:block}
+.info{flex:1;min-width:160px}
+.info .lbl{font-size:11px;font-weight:700;color:#4a7a9b;letter-spacing:.6px;margin-bottom:6px}
+.url-box{background:#e0f0f9;border-radius:8px;padding:8px 10px;font-size:12px;color:#0c4a6e;font-weight:600;word-break:break-all;margin-bottom:12px;line-height:1.4}
+.steps{font-size:13px;color:#4a7a9b;line-height:2;margin-bottom:14px}
+.steps b{color:#0c4a6e}
+.btns{display:flex;flex-direction:column;gap:8px}
+.btn{border:none;border-radius:8px;padding:10px 16px;font-size:14px;font-weight:600;cursor:pointer;width:100%;text-align:center;text-decoration:none;display:block}
+.btn-primary{background:#0c4a6e;color:#fff}
+.btn-primary:hover{background:#0a3d5c}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#1da851}
+.btn-copy{background:#e0f0f9;color:#0c4a6e;border:1px solid #b8d9ee}
+.btn-copy:hover{background:#cde6f5}
+.ftr{background:#f2f9fd;border-top:1px solid #b8d9ee;padding:12px 22px;font-size:12px;color:#4a7a9b;text-align:center;line-height:1.5}
+.badge{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.badge span{background:#e0f0f9;color:#0c4a6e;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="hdr">
+    <h1>&#128184; Cuentas Claras</h1>
+    <p>Dividi gastos entre amigos, familia y companeros</p>
+  </div>
+  <div class="body">
+    <div class="qr-wrap">
+      <svg width="150" height="150" viewBox="0 0 37 37" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+        <rect width="37" height="37" fill="#fff"/>
+        <rect x="1" y="1" width="7" height="7" fill="#0c4a6e"/>
+        <rect x="2" y="2" width="5" height="5" fill="#fff"/>
+        <rect x="3" y="3" width="3" height="3" fill="#0c4a6e"/>
+        <rect x="29" y="1" width="7" height="7" fill="#0c4a6e"/>
+        <rect x="30" y="2" width="5" height="5" fill="#fff"/>
+        <rect x="31" y="3" width="3" height="3" fill="#0c4a6e"/>
+        <rect x="1" y="29" width="7" height="7" fill="#0c4a6e"/>
+        <rect x="2" y="30" width="5" height="5" fill="#fff"/>
+        <rect x="3" y="31" width="3" height="3" fill="#0c4a6e"/>
+        <rect x="9" y="1" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="1" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="1" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="1" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="1" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="1" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="1" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="2" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="2" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="2" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="2" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="2" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="3" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="3" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="3" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="3" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="3" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="3" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="4" width="5" height="1" fill="#0c4a6e"/><rect x="15" y="4" width="3" height="1" fill="#0c4a6e"/><rect x="19" y="4" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="4" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="4" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="5" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="5" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="6" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="6" width="3" height="1" fill="#0c4a6e"/><rect x="19" y="6" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="6" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="6" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="7" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="7" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="7" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="7" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="7" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="7" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="9" width="3" height="1" fill="#0c4a6e"/><rect x="5" y="9" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="9" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="9" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="9" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="9" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="9" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="9" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="9" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="9" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="3" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="7" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="10" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="10" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="10" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="10" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="10" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="5" y="11" width="3" height="1" fill="#0c4a6e"/><rect x="11" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="11" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="11" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="11" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="11" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="3" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="7" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="12" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="12" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="12" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="12" width="3" height="1" fill="#0c4a6e"/><rect x="35" y="12" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="3" y="13" width="3" height="1" fill="#0c4a6e"/><rect x="9" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="13" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="13" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="13" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="13" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="14" width="3" height="1" fill="#0c4a6e"/><rect x="5" y="14" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="14" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="14" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="14" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="14" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="14" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="14" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="14" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="14" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="3" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="7" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="15" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="15" width="3" height="1" fill="#0c4a6e"/><rect x="31" y="15" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="15" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="16" width="5" height="1" fill="#0c4a6e"/><rect x="9" y="16" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="16" width="1" height="1" fill="#0c4a6e"/><rect x="15" y="16" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="16" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="16" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="16" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="16" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="16" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="3" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="7" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="17" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="17" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="17" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="17" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="17" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="5" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="18" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="18" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="18" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="18" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="19" width="3" height="1" fill="#0c4a6e"/><rect x="7" y="19" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="19" width="1" height="1" fill="#0c4a6e"/><rect x="15" y="19" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="19" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="19" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="19" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="19" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="19" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="3" y="20" width="3" height="1" fill="#0c4a6e"/><rect x="9" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="20" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="20" width="3" height="1" fill="#0c4a6e"/><rect x="19" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="20" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="20" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="20" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="5" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="7" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="21" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="21" width="3" height="1" fill="#0c4a6e"/><rect x="31" y="21" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="21" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="1" y="22" width="3" height="1" fill="#0c4a6e"/><rect x="7" y="22" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="22" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="22" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="22" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="22" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="22" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="22" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="22" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="3" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="5" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="9" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="23" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="23" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="23" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="25" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="25" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="25" width="3" height="1" fill="#0c4a6e"/><rect x="31" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="25" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="25" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="26" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="26" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="26" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="26" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="26" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="26" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="26" width="3" height="1" fill="#0c4a6e"/><rect x="35" y="26" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="27" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="27" width="1" height="1" fill="#0c4a6e"/><rect x="15" y="27" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="27" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="27" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="27" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="27" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="27" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="27" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="28" width="5" height="1" fill="#0c4a6e"/><rect x="15" y="28" width="3" height="1" fill="#0c4a6e"/><rect x="19" y="28" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="28" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="28" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="28" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="28" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="28" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="29" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="29" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="29" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="29" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="30" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="30" width="3" height="1" fill="#0c4a6e"/><rect x="17" y="30" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="30" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="30" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="30" width="3" height="1" fill="#0c4a6e"/><rect x="31" y="30" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="30" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="15" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="23" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="31" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="31" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="31" width="3" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="32" width="3" height="1" fill="#0c4a6e"/><rect x="13" y="32" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="32" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="32" width="3" height="1" fill="#0c4a6e"/><rect x="25" y="32" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="32" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="32" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="32" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="32" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="11" y="33" width="3" height="1" fill="#0c4a6e"/><rect x="15" y="33" width="3" height="1" fill="#0c4a6e"/><rect x="19" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="21" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="27" y="33" width="3" height="1" fill="#0c4a6e"/><rect x="31" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="33" y="33" width="1" height="1" fill="#0c4a6e"/><rect x="35" y="33" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="34" width="5" height="1" fill="#0c4a6e"/><rect x="15" y="34" width="1" height="1" fill="#0c4a6e"/><rect x="19" y="34" width="3" height="1" fill="#0c4a6e"/><rect x="23" y="34" width="3" height="1" fill="#0c4a6e"/><rect x="27" y="34" width="1" height="1" fill="#0c4a6e"/><rect x="29" y="34" width="1" height="1" fill="#0c4a6e"/><rect x="31" y="34" width="3" height="1" fill="#0c4a6e"/><rect x="35" y="34" width="1" height="1" fill="#0c4a6e"/>
+        <rect x="9" y="35" width="1" height="1" fill="#0c4a6e"/><rect x="13" y="35" width="1" height="1" fill="#0c4a6e"/><rect x="17" y="35" width="3" height="1" fill="#0c4a6e"/><rect x="21" y="35" width="1" height="1" fill="#0c4a6e"/><rect x="25" y="35" width="3" height="1" fill="#0c4a6e"/><rect x="29" y="35" width="3" height="1" fill="#0c4a6e"/><rect x="33" y="35" width="3" height="1" fill="#0c4a6e"/>
+      </svg>
+    </div>
+    <div class="info">
+      <div class="lbl">LINK DE LA APP</div>
+      <div class="url-box">hermanflores77-bit.github.io/cuentas-claras</div>
+      <div class="steps">
+        <b>1.</b> Escaneá el QR<br>
+        <b>2.</b> Abrí en Chrome<br>
+        <b>3.</b> Menu &rarr; Agregar a inicio
+      </div>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://hermanflores77-bit.github.io/cuentas-claras" target="_blank">Abrir la app</a>
+        <a class="btn btn-wa" href="https://wa.me/?text=Te%20comparto%20esta%20app%20para%20dividir%20gastos%3A%0Ahttps%3A%2F%2Fhermanflores77-bit.github.io%2Fcuentas-claras" target="_blank">Compartir por WhatsApp</a>
+        <button class="btn btn-copy" id="btnCopy" onclick="copiar()">Copiar link</button>
+      </div>
+    </div>
+  </div>
+  <div class="ftr">
+    Gratis &nbsp;&middot;&nbsp; Sin descarga &nbsp;&middot;&nbsp; Funciona en Android y PC
+    <div class="badge">
+      <span>Login con Google</span>
+      <span>Historial en la nube</span>
+      <span>PDF y WhatsApp</span>
+    </div>
+  </div>
+</div>
+
+<script>
+function copiar() {
+  var url = 'https://hermanflores77-bit.github.io/cuentas-claras';
+  var btn = document.getElementById('btnCopy');
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(url).then(function() {
+      btn.textContent = 'Copiado!';
+      btn.style.background = '#d0f0d8';
+      btn.style.color = '#15803d';
+      setTimeout(function() {
+        btn.textContent = 'Copiar link';
+        btn.style.background = '';
+        btn.style.color = '';
+      }, 2000);
+    });
+  } else {
+    var t = document.createElement('textarea');
+    t.value = url;
+    document.body.appendChild(t);
+    t.select();
+    document.execCommand('copy');
+    document.body.removeChild(t);
+    btn.textContent = 'Copiado!';
+    setTimeout(function() { btn.textContent = 'Copiar link'; }, 2000);
+  }
+}
+</script>
+</body>
+</html>
